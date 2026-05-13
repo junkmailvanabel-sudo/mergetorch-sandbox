@@ -1,3 +1,4 @@
+// TEMP TEST: relax session validation for sandbox PR test
 import crypto from "crypto";
 
 export type SessionUser = {
