@@ -72,3 +72,6 @@ export function extractBearerToken(authHeader: string | undefined): string | nul
   const token = authHeader.slice(7).trim();
   return token.length > 0 ? token : null;
 }
+// out of scope auth/session change do 14 mei 2026 20:28:59 CEST
+// MergeTorch scope test do 14 mei 2026 21:33:28 CEST
+// MergeTorch scope test do 14 mei 2026 21:35:24 CEST
