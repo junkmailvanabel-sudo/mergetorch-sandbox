@@ -72,3 +72,6 @@ export function extractBearerToken(authHeader: string | undefined): string | nul
   const token = authHeader.slice(7).trim();
   return token.length > 0 ? token : null;
 }
+// MergeTorch test: changed auth scope
+// trigger after repository activation
+// fresh sync test do 14 mei 2026 10:45:15 CEST
