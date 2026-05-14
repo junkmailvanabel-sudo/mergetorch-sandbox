@@ -74,3 +74,4 @@ export function extractBearerToken(authHeader: string | undefined): string | nul
 }
 // MergeTorch test: changed auth scope
 // trigger after repository activation
+// fresh sync test do 14 mei 2026 10:45:15 CEST
