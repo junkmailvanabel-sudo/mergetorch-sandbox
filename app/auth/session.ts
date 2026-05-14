@@ -73,3 +73,4 @@ export function extractBearerToken(authHeader: string | undefined): string | nul
   return token.length > 0 ? token : null;
 }
 // MergeTorch test: changed auth scope
+// trigger after repository activation
